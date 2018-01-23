@@ -8,5 +8,10 @@ If this is successful, you should see a colored bash prompt upon re-login.
 
 
 ## Setting up network bridge
+When setting up a vm with migration in mind, we need to have a stable network configuration. This is done by creating a network bridge on the source and destination machines, creating a Linux tap device to the bridge, and then connecting the guest VM to the tap device. On the guest end, you need to assign it a static ip from a reserved subnet (there is a sheet for reserved subnets somewhere) as well as some other network stuff. All of this is done by editing `/etc/network/interfaces` on both the host and guest
+
+### Host
+
+### Guest
 
 ## Building Qemu from source
