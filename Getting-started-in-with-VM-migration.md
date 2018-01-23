@@ -21,7 +21,7 @@ iface eth0 inet manual
 
 auto br0
 iface br0 inet static                                                                                                                         
-address 10.128.2.4 **<~ the ip address specific to the machine**
+address 10.128.2.4
 netmask 255.255.0.0
 network 10.128.0.0
 broadcast 10.128.255.255
@@ -33,8 +33,9 @@ bridge_ports eth0
 bridge_fd 0
 bridge_maxwait 0
 bridge_stp off
-
 ```
+Where the address is specific to the machine
 ### Guest
+
 
 ## Building Qemu from source
