@@ -7,3 +7,4 @@ Then make the mountpoint /home/jterner1 using mkdir. Finally, mount it with `sud
 If this is successful, you should see a colored bash prompt upon re-login.
 
 
+## Setting up network bridge
