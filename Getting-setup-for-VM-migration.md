@@ -48,7 +48,7 @@ dns-nameservers 10.128.0.1
 dns-search osnet1.cs.binghamton.edu
 ```
 ## Building Qemu from source
-We are using qemu version 2.8.0, which we will install from source.
+We are using qemu version 2.8.0, which we will install from source. Note: I am putting the code in in /src for now.
 This follows the typical UNIX build process. However, it's important to set the proper configuration flags first:
 
 `./configure --target-list=x86_64-softmmu`
