@@ -50,6 +50,9 @@ dns-search osnet1.cs.binghamton.edu
 ## Building Qemu from source
 We are using qemu version 2.8.0, which we will install from source.
 This follows the typical UNIX build process. However, it's important to set the proper configuration flags first:
+
 `./configure --target-list=x86_64-softmmu`
+
 followed by
+
 `make && make install`
