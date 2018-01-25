@@ -1,1 +1,0 @@
-[precopy migration](https://github.com/Prgrmman/vmnotes/wiki/Pre-copy-migration)
