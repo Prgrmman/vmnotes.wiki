@@ -56,3 +56,5 @@ This follows the typical UNIX build process. However, it's important to set the 
 followed by
 
 `make && make install`
+
+Note: the modified version of Qemu that we are using is 2.8.1.1, which contains a script called `run.sh`. This script is responsible for building the cscope and ctags database
