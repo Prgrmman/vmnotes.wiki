@@ -6,7 +6,7 @@ The point of this page is to understand the intricacies of Qemu Guest Ram repres
 [Another overview of memory management](https://github.com/aosp-mirror/platform_external_qemu/blob/master/docs/QEMU-MEMORY-MANAGEMENT.TXT) (this article also mentions dirty page tracking)
 
 ## Architecture
-From what I understand DIMM is our standard RAM board, with multiple random access memory chips on one board. Hotplugging is a way of just adding more RAM boards, like you would be sticking an extra stick into your computer.
+From what I understand DIMM is our standard RAM board, with multiple random access memory chips on one board. Hotplugging is a way of just adding more RAM boards, like you would by sticking an extra stick into your computer.
 DIMMs are modeled through the creation of a "pc-dimm" device, and to hotplug more DIMM is to create a new pc-dimm device. As the above article says, the RAM isn't "in" the pc-dimm device, but rather, each pc-dimm device must be associated with one memory-backend object (1:1).
 ![diagram](http://4.bp.blogspot.com/-vltgZvAGndU/Vo-AE3tnPVI/AAAAAAAAAhE/4Fv88OYrs4I/s1600/qemu-memory-design.png)
 
@@ -19,6 +19,7 @@ There exists memory regions for the following:
 * Regions of ROM pages (read only)
 * Regions of I/O pages (used to interact with virtual hardware)
 As seen in the diagram, the relation from the physical address space and the memory regions is one-to-multiple.
+
 
 
 
