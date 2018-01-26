@@ -20,7 +20,6 @@ There exists memory regions for the following:
 * Regions of I/O pages (used to interact with virtual hardware)
 As seen in the diagram, the relation from the physical address space and the memory regions is one-to-multiple.
 
-
-
+[This is also helpful](https://github.com/qemu/qemu/blob/master/docs/devel/memory.txt)
 
  
