@@ -32,7 +32,12 @@ Goes into save_live_pending() depending on each SaveStateEntry found in `savevm_
 
 `ram_save_iterate(..)`: this function is invoked when dealing with RAM state. I haven't really looked at the body yet, but this function calls ram_find_and_save_block.
 
-`ram_find_and_save_block(..)`:  Finds a dirty page and sends it to dst_file (destination).
+`ram_find_and_save_block(..)`:  Finds a dirty page and sends it to dst_file (destination). What's strange is that is uses pss (page search status) struct and assigns it the block of the last_seen_block. But then immediately after, it just assigns this field as the head of the ram block list. This function breaks up into two parts, the part that finds the dirty block, and the part that saves/sends the corresponding dirty pages. The part that "finds" the pages first checks for queued pages, and failing that, just tries to find something that is dirty by calling `find_dirty_block`. This process will loop until there are no more found pages, or the again variable is set to false. Pages are sent with a call to `ram_save_host_page`.
+
+`find_dirty_block`:
+
+`ram_save_host_page`:
+
 
 
 
