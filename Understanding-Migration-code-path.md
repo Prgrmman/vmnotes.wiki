@@ -5,8 +5,8 @@ The following starts in `migration/migration.c`
 
 I'm interested in the MigrationState object:
 * defined in `include/migration/migration.h`
-* it contains a `QEMUFile *to_dst_file`. I'm just curious how information in this QEMU file is sent over.
-* `QEMUFile` object is implemented in `migration/qemu-file.c`. As far as I can tell, this is just some wrapper around a data buffer. Not too interesting. What is interesting is that QEMUFiles are internally using iovecs (scatter/gather IO).
+* it contains a `QEMUFile *to_dst_file`. I'm just curious how information in this QEMU file is sent over. 
+* `QEMUFile` object is implemented in `migration/qemu-file.c`. As far as I can tell, this is just some wrapper around a data buffer. This object can be configured to use an iovec buffer or an in place buffer (`f->buf`). What is very interesting is the ops struct found in every QEMUFile. This contains an abstracted API for file operations. After looking at the code path from migration, I am lead to believe that the `f->ops->writev_buffer(..)` is set to `channel_writev_buffer(..)`, which I guess to be an abstraction around a socket.
 * There is this `QTAILQ_FOREACH` macro that would be worth looking over at some point
 
 ## Cursory Overview of code path (or at least what I was told to focus on). 
