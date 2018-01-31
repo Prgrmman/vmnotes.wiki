@@ -23,4 +23,6 @@ As seen in the diagram, the relation from the physical address space and the mem
 
 [This is also helpful](https://github.com/qemu/qemu/blob/master/docs/devel/memory.txt)
 
+[Dirty Ram tracking](https://www.linux-kvm.org/images/6/66/2012-forum-live-migration.pdf)
+
  
