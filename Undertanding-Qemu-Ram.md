@@ -4,6 +4,7 @@ The point of this page is to understand the intricacies of Qemu Guest Ram repres
 [A quick overview](http://blog.vmsplice.net/2016/01/qemu-internals-how-guest-physical-ram.html)
 
 [Another overview of memory management](https://github.com/aosp-mirror/platform_external_qemu/blob/master/docs/QEMU-MEMORY-MANAGEMENT.TXT) (this article also mentions dirty page tracking)
+[Dirty page tracking](https://lists.gnu.org/archive/html/qemu-devel/2016-01/msg00964.html)
 
 ## Architecture
 From what I understand DIMM is our standard RAM board, with multiple random access memory chips on one board. Hotplugging is a way of just adding more RAM boards, like you would by sticking an extra stick into your computer.
