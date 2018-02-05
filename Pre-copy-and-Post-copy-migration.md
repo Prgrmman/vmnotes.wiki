@@ -14,3 +14,7 @@ The `info migrate` command will tell you the status of the migration thus far
 ### Things to keep in mind
 
 Excessive dirtying of pages can make this process slow. There are a few parameters that can be tweaked to make this process happen faster. One thing is called "rate limiting". Rate limiting sets a limit on the number of pages sent over the network to limit network congestion. This limit operates irrespective of the dirtying rate. Auto-convergence can can also be tweaked.
+
+
+## Post copy stuff
+[use this page](https://wiki.qemu.org/Features/PostCopyLiveMigration)
